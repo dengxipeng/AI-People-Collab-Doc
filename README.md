@@ -79,8 +79,11 @@ supabase/
   seed.sql                             # 演示文档
   functions/mcp/index.ts               # MCP Server + 网页编辑器托管（单文件）
 web/                                   # 网页编辑器构建产物（部署到 Storage web 桶）
+docs/                                  # Code Wiki：架构、数据模型、MCP、前端、部署、工作流
 .env.example                           # 环境变量示例
 ```
+
+详细设计文档见 [docs/README.md](docs/README.md)。
 
 ## License
 
